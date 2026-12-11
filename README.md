@@ -6,6 +6,8 @@ AI tools that work on a FileMaker file read the data definition language (DDL), 
 
 The ADK `filemaker` command line tool can set a field's comment. It has no way to set an annotation, and neither the XML patch route nor the MBS plug-in can either. The skill sets annotations and display names by driving Manage Database on a Mac.
 
+Read the full write-up, install steps and FAQ: [FileMaker 26 field annotations for AI](https://worldcloud.com/agentic-development-kit/ai-annotations.html).
+
 ## What is in this repository
 
 | Path | What it is |
